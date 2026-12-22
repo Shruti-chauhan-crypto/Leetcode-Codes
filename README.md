@@ -217,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0620-not-boring-movies](https://github.com/Shruti-chauhan-crypto/Leetcode-Codes/tree/master/0620-not-boring-movies) |
 | [1045-customers-who-bought-all-products](https://github.com/Shruti-chauhan-crypto/Leetcode-Codes/tree/master/1045-customers-who-bought-all-products) |
 | [1280-students-and-examinations](https://github.com/Shruti-chauhan-crypto/Leetcode-Codes/tree/master/1280-students-and-examinations) |
+| [1341-movie-rating](https://github.com/Shruti-chauhan-crypto/Leetcode-Codes/tree/master/1341-movie-rating) |
 ## Sorting
 |  |
 | ------- |
